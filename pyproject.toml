@@ -1,0 +1,18 @@
+[project]
+name = "agentic-rag"
+version = "0.1.0"
+description = "An agentic Retrieval-Augmented Generation pipeline using LangGraph, LangChain, ChromaDB, and Ollama"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "chromadb>=1.5.0",
+    "langchain>=1.2.10",
+    "langchain-community>=0.4.1",
+    "langchain-core>=1.2.13",
+    "langchain-huggingface>=1.2.0",
+    "langchain-ollama>=1.0.1",
+    "langchain-text-splitters>=1.1.0",
+    "langgraph>=0.4.1",
+    "pypdf>=6.7.1",
+    "sentence-transformers>=5.2.3",
+]
